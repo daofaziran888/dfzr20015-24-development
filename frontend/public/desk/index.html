@@ -19,6 +19,17 @@
       <button id="locate" class="secondary" type="button">记录当前位置</button
       ><small id="location"></small>
     </div>
+    <label
+      >现场影像<input
+        id="photo"
+        type="file"
+        accept="image/*"
+        capture="environment" /></label
+    >
+    <small
+      >先登记补传凭证再写入相册；保存未完成时退出，可在下方按凭证续办，同一影像不会重复建档。</small
+    >
+    <div id="photos" class="photo-list" aria-live="polite"></div>
     <p><button>保存到本机</button></p>
   </form>
 </section>

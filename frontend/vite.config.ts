@@ -8,6 +8,8 @@ export default defineConfig({
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
+      // 仅测试使用：让 vitest 能导入 public/desk 下的移动端入口模块
+      '@desk': fileURLToPath(new URL('./public/desk', import.meta.url)),
     },
   },
   server: {
